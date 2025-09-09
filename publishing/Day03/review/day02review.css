@@ -1,0 +1,52 @@
+.card {
+  border: 1px solid black;
+  width: 300px;
+  height: 650px;
+}
+
+.card > .image {
+  position: relative;
+  justify-content: center;
+  padding-left: 40px;
+}
+
+.card > .circles {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 5px;
+}
+
+.card > .circles > .circle {
+  width: 10px;
+  height: 10px;
+  background-color: rgb(184, 171, 156);
+  border-radius: 999px;
+}
+
+.card > .some > .text {
+  margin-bottom: 30px;
+  display: flex;
+}
+
+.card > .some > .price {
+  font-weight: 600;
+}
+
+.card > .info > .more {
+  border-radius: 200px;
+  background-color: #346aff;
+  border: none;
+  color: white;
+  padding: 10px 20px 10px 20px;
+  cursor: pointer;
+}
+
+.card > .info > .buy {
+  border-radius: 200px;
+  background-color: rgb(255, 255, 255);
+  border: none;
+  color: #346aff;
+  padding: 10px 20px 10px 20px;
+  cursor: pointer;
+}

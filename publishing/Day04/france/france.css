@@ -1,0 +1,46 @@
+.card {
+  padding: 50px;
+  background-color: rgb(224, 224, 208);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.france {
+  width: 440px;
+  height: 680px;
+  background-image: url(france.jpg);
+  background-size: cover;
+  background-position: 50% 50%;
+  border-radius: 18px;
+}
+
+.text {
+  padding: 45px 25px;
+  color: white;
+  font-size: 32px;
+  font-weight: 500;
+  display: flex;
+}
+
+.sub-text {
+  padding: 0px 30px;
+  color: white;
+  font-size: 20px;
+}
+
+.box {
+  width: 440px;
+  height: 680px;
+  background-size: cover;
+  background-position: 50% 50%;
+  border-radius: 18px;
+  background-image: linear-gradient(
+    to bottom,
+    #60e58e,
+    #8cd977,
+    #a9cd6a,
+    #bdc164,
+    #cbb566
+  );
+}

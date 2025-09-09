@@ -1,0 +1,158 @@
+section {
+  height: 100vh;
+}
+
+.first {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  margin-top: 80px;
+}
+
+.first > .MainBG {
+  position: absolute;
+
+  background-image: url(kakaoMain.png);
+  background-size: contain;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 2;
+}
+
+.first > .yellowBG {
+  position: absolute;
+  top: 0px;
+
+  width: 100%;
+  height: 81.45%;
+  background-color: #ffef6b;
+}
+
+.first > .text {
+  padding-left: 50px;
+  margin-bottom: 300px;
+
+  z-index: 4;
+}
+
+.first > .text > h3 {
+  font-size: 49px;
+  font-weight: bolder;
+
+  padding: 50px 0px;
+
+  line-height: 1.4;
+}
+
+.first > .text > .top {
+  font-weight: 330;
+  font-size: 16px;
+
+  line-height: 1.95;
+  margin-bottom: 20px;
+}
+
+.first > .text > .bottom {
+  font-weight: 330;
+  font-size: 16px;
+
+  line-height: 1.95;
+  margin-bottom: 40px;
+}
+
+.first > .text > .stores {
+  position: relative;
+  display: flex;
+
+  flex-direction: row;
+  gap: 10px;
+}
+
+.first > .text > .stores > .store {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 178px;
+  height: 56px;
+  background-color: white;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16.2px;
+
+  gap: 5px;
+}
+
+.first > .text > .stores > .store > .google {
+  width: 24px;
+  height: 24px;
+
+  object-fit: contain;
+}
+
+.first > .text > .stores > .store > .apple {
+  width: 24px;
+  height: 24px;
+
+  object-fit: contain;
+}
+
+/* second section */
+
+.second {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.second > .subBG > image {
+  width: 100px;
+  height: 100px;
+
+  object-fit: contain;
+}
+
+.second > .par {
+  margin-top: 150px;
+}
+
+.second > .par > h3 {
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.35;
+}
+
+.second > .par > .ment {
+  margin-top: 24px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #666;
+}
+
+.second > .par > .account {
+  display: block;
+  background-color: #f6f6f6;
+  width: 258px;
+  height: 56px;
+  font-size: 16px;
+  line-height: 56px;
+  color: #333;
+  border: none;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* hover */
+
+.first > .text > .stores > .store:hover {
+  cursor: pointer;
+}

@@ -1,0 +1,53 @@
+.text {
+  font-size: smaller;
+}
+
+.bar-selected {
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px 5px 10px;
+  color: white;
+  background-color: rgb(67, 171, 179);
+}
+
+.bar {
+  color: #666666;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px 5px 10px;
+  margin-bottom: 10px;
+}
+
+.menu {
+  margin-bottom: 50px;
+  font-weight: 700;
+  font-size: larger;
+}
+
+.burger {
+  display: flex;
+  margin-top: 15px;
+  margin-right: 10px;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  font-weight: 600;
+}
+
+.order {
+  border-radius: 999px;
+  border: none;
+  background-color: #58b9bd;
+  font-weight: 600;
+  padding: 10px 20px;
+  color: white;
+  box-shadow: #4c9fc5 0px 10px 10px -10px;
+}
+
+.order > i {
+  color: yellow;
+}
+
+.order:hover {
+  background-color: #3d7474;
+}

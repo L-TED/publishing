@@ -1,0 +1,17 @@
+section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.box {
+  width: 250px;
+  height: 250px;
+
+  background-color: rgb(211, 157, 157);
+}
+
+@media screen and (max-width: 900px) {
+  section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

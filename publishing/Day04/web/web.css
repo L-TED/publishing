@@ -1,0 +1,38 @@
+header {
+  display: flex;
+  flex-direction: row;
+}
+
+nav {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px;
+
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.links {
+  display: flex;
+  flex-direction: row;
+
+  align-items: center;
+}
+
+.links > button {
+  border: none;
+  background-color: transparent;
+  padding: 11px 16px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.links > button:hover {
+  cursor: pointer;
+  background-color: #eeeeee;
+}

@@ -1,0 +1,13 @@
+.container {
+  text-align: left;
+  background-color: #e6e6e6;
+  width: 400px;
+  height: 400px;
+}
+.cloth {
+  background-color: #e6e6e6;
+  display: flex;
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+}

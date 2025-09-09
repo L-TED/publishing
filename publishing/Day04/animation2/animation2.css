@@ -1,0 +1,30 @@
+.box {
+  width: 150px;
+  height: 150px;
+
+  background-color: cadetblue;
+
+  animation-name: ABC;
+  /* 임의의 애니메이션 이름 */
+  animation-duration: 2s;
+  /* 애니메이션의 지속 시간 */
+  animation-fill-mode: forwards;
+  /* 애니메이션이 끝난 이후*/
+  animation-delay: 1.5s;
+  animation-iteration-count: 1;
+  animation-timing-function: cubic-bezier(0, 0.99, 0, 0.99);
+}
+
+@keyframes ABC {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(100px, 100px);
+    background-color: aquamarine;
+  }
+  100% {
+    transform: translate(500px, 0);
+    background-color: slategray;
+  }
+}

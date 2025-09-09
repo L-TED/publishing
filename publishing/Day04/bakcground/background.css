@@ -1,0 +1,21 @@
+.card {
+  width: 340px;
+  height: 600px;
+  background-image: url("sunset.jpg");
+  background-size: cover;
+  background-position: 50% 50%;
+
+  border-radius: 8px;
+  padding-left: 10px;
+  padding-top: 20px;
+}
+
+.title {
+  font-size: 30px;
+  color: white;
+  font-weight: 700;
+}
+
+.sub {
+  font-size: 15px;
+}

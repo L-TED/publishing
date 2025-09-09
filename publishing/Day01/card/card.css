@@ -1,0 +1,12 @@
+.card {
+  color: rgb(177, 69, 177);
+  width: 250px;
+  border: 2px solid rgb(114, 102, 156);
+}
+
+.image {
+  width: 250px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}

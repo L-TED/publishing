@@ -1,0 +1,120 @@
+section {
+  padding: 50px;
+  background-color: #f7f8fb;
+}
+
+.title {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+}
+
+.title > h2 {
+  font-size: 56px;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+
+.title > span {
+  color: #0066cc;
+  cursor: pointer;
+}
+
+.products {
+  display: flex;
+  flex-direction: row;
+  padding: 50px;
+  gap: 100px;
+}
+
+.products > .phone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.products > .phone > .colors {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  margin-top: 40px;
+}
+
+.brown {
+  background-color: #bfa48f;
+}
+.titanium {
+  background-color: #c2bcb2;
+}
+.white {
+  background-color: white;
+}
+.black {
+  background-color: black;
+}
+
+.products > .phone > .colors > .circle {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+}
+
+.products > .phone > .name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1d1d1f;
+  margin-top: 40px;
+}
+
+.products > .phone > .sub {
+  color: #1d1d1f;
+  margin-top: 30px;
+}
+
+.products > .phone > .price {
+  color: #1d1d1f;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.products > .phone > .buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.products > .phone > .buttons > .more {
+  border: none;
+  color: white;
+  background-color: #0076df;
+  border-radius: 30px;
+  padding: 11px 21px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.products > .phone > .buttons > .purchase {
+  border: none;
+  color: #0076df;
+  background-color: transparent;
+  border-radius: 30px;
+  padding: 11px 21px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.products > .phone > .buttons > .purchase:hover {
+  text-decoration: underline;
+}
+
+.phone > picture:hover {
+  scale: 1.05;
+  transition: all 0.5s;
+}
+
+.title > span:hover {
+  text-decoration: underline;
+}

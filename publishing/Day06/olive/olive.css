@@ -1,0 +1,116 @@
+.product {
+  width: 255px;
+  padding: 30px 20px 35px;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  border: 1px solid black;
+}
+
+.product > .product__img {
+  position: relative;
+}
+
+.product > .product__img > img {
+  width: 215px;
+  height: 215px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.product > .product__img > .ri-heart-3-line {
+  position: absolute;
+
+  bottom: 1px;
+  right: -2px;
+
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ebebeb;
+  color: #ebebeb;
+  background-color: #fff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 3;
+}
+
+.product > .product__brand {
+  color: #777;
+  font-weight: 700;
+  font-size: 14px;
+
+  text-align: center;
+  margin-top: 16px;
+}
+
+.product > .product__name {
+  font-size: 14px;
+  text-align: center;
+
+  margin-top: 14px;
+}
+
+.product > .product__tags {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.product > .product__tags > .tag__price-com {
+  font-size: 14px;
+  text-align: center;
+  font-weight: 500;
+
+  color: #777777;
+  text-decoration: line-through;
+}
+
+.product > .product__tags > .tag__price-dis {
+  font-size: 20px;
+  text-align: center;
+  font-weight: 500;
+
+  color: #e20202;
+}
+
+.product > .product__promotions {
+  margin-top: 10px;
+
+  display: flex;
+  justify-content: center;
+}
+
+.product > .product__promotions > .promotion__sale {
+  font-size: 12px;
+  text-align: center;
+  width: 40px;
+  height: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  border-radius: 18px;
+  background-color: #f65c60;
+}
+
+.product > .product__promotions > .promotion__today {
+  font-size: 12px;
+  text-align: center;
+  width: 60px;
+  height: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  border-radius: 18px;
+  background-color: #f374b7;
+}
