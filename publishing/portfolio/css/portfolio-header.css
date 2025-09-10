@@ -1,0 +1,91 @@
+.H {
+  width: 100%;
+
+  position: fixed;
+
+  background-color: #f0e8e5;
+
+  z-index: 10;
+}
+
+.H > .N {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  height: 60px;
+}
+
+.H > .N > a > i {
+  display: none;
+
+  font-weight: bold;
+}
+
+.H > .N > a > h1 {
+  font-size: 30px;
+  font-weight: bolder;
+  color: #96653d;
+}
+
+.H > .N > .U {
+  display: flex;
+
+  font-weight: bold;
+
+  gap: 20px;
+  margin-left: 400px;
+}
+
+.H > .N > .U > a > .L {
+  padding: 20px 30px;
+  color: #b87c4c;
+  transition: all 0.3s;
+}
+
+/* hover */
+
+.H > .N > a > h1:hover {
+  cursor: pointer;
+}
+
+.H > .N > .U > a > .L:hover {
+  cursor: pointer;
+  color: #ffffff;
+  background-color: #dac3ab;
+}
+
+/* @media */
+
+@media screen and (max-width: 1020px) {
+  .H > .N {
+    width: 100%;
+
+    max-width: 100px;
+    margin: 0 auto;
+  }
+
+  .H > .N > a > i {
+    display: block;
+
+    color: #96653d;
+
+    font-size: 30px;
+
+    margin-right: 10vw;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .H > .N > .U {
+    display: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}

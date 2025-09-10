@@ -1,0 +1,84 @@
+header {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+
+  width: 100%;
+}
+
+nav {
+  width: 100%;
+  max-width: 1200px;
+  height: 5rem;
+  margin: 0 auto;
+  padding: 0px 22px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav > a {
+  font-size: 30px;
+}
+
+nav > ul {
+  gap: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+/* main */
+
+section {
+  width: 100%;
+  height: 80vh;
+}
+
+.hero {
+  background-image: url(../css/cnd.jpg);
+  background-size: cover;
+  background-position: 50% 40%;
+  height: 70vh;
+}
+
+.weare {
+  padding: 2em;
+}
+
+.weare > .weare__contents {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 0px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.weare__contents > .contents__upper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.weare__contents > .contents__upper > h2 {
+  font-size: 24px;
+}
+
+.weare__contents > .contents__upper > p {
+  font-size: 18px;
+  border-left: 3px solid black;
+  padding-left: 12em;
+}
+
+.weare__contents > .contents__lower {
+  display: flex;
+}
+
+.weare__contents > .contents__lower > .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

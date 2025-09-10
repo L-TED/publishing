@@ -8,38 +8,111 @@
       href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/reset.css" />
-    <link rel="stylesheet" href="portfolio.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/portfolio-header.css" />
+    <link rel="stylesheet" href="css/portfolio-main.css" />
+    <link rel="stylesheet" href="css/portfolio-footer.css" />
   </head>
   <body>
     <header class="H">
       <nav class="N">
-        <h1>Portfolio</h1>
+        <a href="#HOME"><h1>Portfolio</h1></a>
         <ul class="U">
-          <li class="L">HOME</li>
-          <li class="L">PROJECTS</li>
-          <li class="L">ABOUT</li>
-          <li class="L">CONTACT</li>
+          <a href="#HOME"><li class="L">HOME</li></a>
+          <a href="#PROJECT"><li class="L">PROJECTS</li></a>
+          <a href="#ABOUT"><li class="L">ABOUT</li></a>
+          <a href="#CONTACT"><li class="L">CONTACT</li></a>
         </ul>
-        <a href=""><i class="ri-menu-2-line"></i></a>
+        <a href="#HOME"><i class="ri-menu-2-line"></i></a>
       </nav>
     </header>
-    <main class="M">
+    <main class="M" id="HOME">
       <section class="B">
+        <div class="screen"></div>
         <div class="BG"></div>
-        <h1>Making a Portfolio</h1>
+        <div class="txt">
+          <h1>Making a Portfolio</h1>
+          <p>Write down learning progress</p>
+        </div>
       </section>
-      <section class="P">
-        <h2>PROJECT</h2>
+
+      <section class="P" id="PROJECT">
+        <div class="pj">
+          <h2>PROJECT</h2>
+        </div>
+        <div class="cards">
+          <a class="card"
+            ><div class="overlay"></div>
+            <i class="ri-loader-2-line"></i
+          ></a>
+          <a class="card"
+            ><div class="overlay"></div>
+            <i class="ri-loader-2-line"></i
+          ></a>
+          <a class="card"
+            ><div class="overlay"></div>
+            <i class="ri-loader-2-line"></i
+          ></a>
+          <a class="card"
+            ><div class="overlay"></div>
+            <i class="ri-loader-2-line"></i
+          ></a>
+          <a class="card"
+            ><div class="overlay"></div>
+            <i class="ri-loader-2-line"></i
+          ></a>
+          <a class="card"
+            ><div class="overlay"></div>
+            <i class="ri-loader-2-line"></i
+          ></a>
+          <a class="card"
+            ><div class="overlay"></div>
+            <i class="ri-loader-2-line"></i
+          ></a>
+          <a class="card"
+            ><div class="overlay"></div>
+            <i class="ri-loader-2-line"></i
+          ></a>
+        </div>
       </section>
-      <section>
-        <h2>ABOUT</h2>
+
+      <section class="A" id="ABOUT">
+        <div class="about">
+          <h2>ABOUT</h2>
+          <div class="me">
+            <a href="" class="intro"
+              ><i class="ri-file-cloud-fill"></i>
+              <p>works</p></a
+            >
+            <a href="" class="intro"
+              ><i class="ri-blogger-line"></i>
+              <p>blog</p></a
+            >
+            <a href="" class="intro"
+              ><i class="ri-contacts-fill"></i>
+              <p>contact</p></a
+            >
+          </div>
+        </div>
       </section>
-      <section>
-        <h2>CONTACT</h2>
+
+      <section class="C" id="CONTACT">
+        <div class="contact">
+          <div class="txt">
+            <h2>CONTACT</h2>
+            <p>Thanks</p>
+            <div class="img"></div>
+          </div>
+        </div>
+        <div class="box">
+          <textarea class="N" placeholder="Name"></textarea>
+          <textarea class="T" placeholder="Title"></textarea>
+          <textarea class="Mg" placeholder="Message"></textarea>
+        </div>
       </section>
-      <section></section>
     </main>
-    <footer></footer>
+    <footer>
+      <h4 class="copyright">@2025. Lee Hee do. All rights reserved.</h4>
+    </footer>
   </body>
 </html>

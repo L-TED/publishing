@@ -1,0 +1,462 @@
+/* main */
+
+section {
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+main {
+  background-color: #f7f4ea;
+}
+
+/* section Background */
+.M > .B {
+  width: 100%;
+  height: 90vh;
+
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.M > .B > .screen {
+  background: #222222;
+  background: linear-gradient(
+    180deg,
+    rgb(36, 36, 36) 0%,
+    rgba(89, 89, 89, 1) 50%,
+    rgba(247, 244, 234, 1) 100%
+  );
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0px;
+  left: 0px;
+  opacity: 0.5;
+  z-index: 4;
+}
+
+.M > .B > .BG {
+  background-image: url(cnd.jpg);
+  background-position: 70% 10%;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  width: 100%;
+  height: 100%;
+
+  top: 0px;
+  left: 0px;
+
+  position: absolute;
+  z-index: 3;
+}
+
+.M > .B > .txt {
+  width: 100%;
+  max-width: 1200px;
+  height: 30rem;
+  padding: 100px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.M > .B > .txt > h1 {
+  font-size: 8vh;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+
+  position: absolute;
+  z-index: 5;
+
+  margin-bottom: 170px;
+}
+
+.M > .B > .txt > p {
+  font-size: 4vh;
+  color: rgb(255, 255, 255);
+  font-weight: 400;
+
+  margin-top: 3em;
+
+  display: flex;
+  position: absolute;
+  z-index: 5;
+}
+
+/* section Project */
+
+.M > .P {
+  width: 100%;
+  height: 100vh;
+
+  padding: 100px;
+
+  margin: 0 auto;
+  border: 1px solid #6d8367;
+}
+
+.M > .P > .pj {
+  margin: 5rem auto;
+}
+
+.M > .P > .pj > h2 {
+  font-size: 30px;
+  font-weight: bold;
+
+  color: #a8bba3;
+  display: flex;
+  justify-content: center;
+}
+
+.M > .P > .cards {
+  max-width: 80vw;
+  height: 100%;
+  max-height: 450px;
+
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  grid-template-rows: repeat(2, auto);
+
+  border: 1px solid #6d8367;
+  position: relative;
+}
+
+.M > .P > .cards > .card {
+  width: 100%;
+  max-width: 100%;
+
+  font-size: 50px;
+  font-weight: bold;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #a8bba3;
+
+  transition: 0.4s ease-in-out;
+  overflow: hidden;
+}
+
+.M > .P > .cards > .card > i {
+  position: absolute;
+  z-index: 1;
+}
+
+.overlay {
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #6d8367;
+  transition: all 0.5s;
+}
+
+/* section About */
+
+.M > .A {
+  display: flex;
+  position: relative;
+
+  width: 100%;
+  height: 80vh;
+
+  padding: 100px;
+
+  margin: 0 auto;
+  border: 1px solid #6d8367;
+}
+
+.M > .A > .about {
+  width: 100%;
+  top: 0px;
+  left: 0px;
+
+  display: flex;
+  align-items: flex-start;
+}
+
+.M > .A > .about > h2 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #a8bba3;
+}
+
+.M > .A > .about > .me {
+  display: flex;
+  width: 100%;
+
+  height: 50vh;
+
+  border: 1px solid #6d8367;
+
+  margin-left: 30px;
+}
+
+.M > .A > .about > .me > .intro {
+  display: flex;
+  margin: 0 auto;
+
+  padding-top: 50px;
+  gap: 10px;
+  color: #a8bba3;
+}
+
+.M > .A > .about > .me > .intro > i {
+  font-size: 32px;
+}
+
+.M > .A > .about > .me > .intro > p {
+  font-size: 22px;
+}
+
+/* section contact */
+.M > .C {
+  width: 100%;
+  height: 80vh;
+
+  padding: 100px;
+
+  margin: 0 auto;
+  border: 1px solid #6d8367;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.M > .C > .contact {
+  width: 100%;
+  max-width: 450px;
+  height: 450px;
+
+  border: 1px solid #a8bba3;
+}
+
+.M > .C > .contact > .txt {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 50px;
+  margin: 0 auto;
+}
+
+.M > .C > .contact > .txt > h2 {
+  font-size: 30px;
+
+  font-weight: bold;
+  color: #a8bba3;
+
+  padding: 10px;
+}
+
+.M > .C > .contact > .txt > p {
+  font-size: 20px;
+
+  font-weight: bold;
+  color: #a8bba3;
+  padding: 10px;
+  margin-bottom: 15px;
+
+  text-align: center;
+}
+
+.M > .C > .contact > .txt > .img {
+  background-image: url(thank-3148710_640.png);
+  background-position: 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  max-width: 22vw;
+  max-height: 20vh;
+  box-shadow: 0px 0px 20px 0px rgba(117, 68, 31, 0.86);
+  -webkit-box-shadow: 0px 0px 20px 0px rgba(117, 68, 31, 0.86);
+  -moz-box-shadow: 0px 0px 20px 0px rgba(117, 68, 31, 0.86);
+
+  width: 28vw;
+  height: 26vh;
+}
+
+.M > .C > .contact > .photo {
+  width: 100%;
+  height: 100%;
+}
+
+.M > .C > .box {
+  width: 30vw;
+  height: 30vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+.M > .C > .box > .N {
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  max-height: 30px;
+  border: 1px solid #a8bba3;
+  color: #a8bba3;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+}
+
+.M > .C > .box > .T {
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  max-height: 30px;
+  border: 1px solid #a8bba3;
+  color: #a8bba3;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+}
+
+.M > .C > .box > .Mg {
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  max-height: 300px;
+  border: 1px solid #a8bba3;
+  color: #a8bba3;
+  font-weight: bold;
+
+  display: flex;
+  align-items: start;
+}
+
+textarea {
+  resize: none;
+  overflow: hidden;
+}
+
+/* hover / :: */
+
+.M > .B > .txt > h1::first-letter {
+  font-size: 100px;
+  color: rgb(185, 105, 0);
+}
+
+.M > .P > .cards > .card:hover .overlay {
+  width: 100%;
+}
+
+/* @media */
+
+@media screen and (max-width: 450px) {
+  .M > .B > .txt > h1 {
+    font-size: 3vh;
+  }
+
+  .M > .B > .txt > p {
+    font-size: 1.5vh;
+  }
+
+  .M > .A > .about > .me > .intro {
+    padding-top: 0;
+    padding-bottom: 1em;
+  }
+
+  .M > .A > .about > .me > .intro > i {
+    font-size: 3vh;
+  }
+
+  .M > .A > .about > .me > .intro > p {
+    font-size: 3vh;
+  }
+
+  .M > .C > .contact > .txt > .img {
+    width: 9vw;
+    height: 8vh;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .M > .P > .cards {
+    grid-template-columns: repeat(2, 1fr);
+    width: 70vw;
+  }
+
+  .M > .B > .txt > h1 {
+    line-height: 5.5rem;
+  }
+
+  .M > .B > .txt > p {
+    margin-top: 200px;
+  }
+
+  .M > .P {
+    border: none;
+  }
+
+  .M > .A {
+    border: none;
+  }
+
+  .M > .A > .about {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .M > .A > .about > .me {
+    max-width: 50vw;
+    flex-direction: column;
+    padding: 50px 10px;
+    gap: 30px;
+    margin-top: 2em;
+  }
+
+  .M > .C {
+    max-width: 50vw;
+    flex-direction: column;
+    border: none;
+    padding: 50px 10px;
+
+    margin-left: 10em;
+  }
+
+  .M > .C > .box {
+    padding: 30px 20px;
+    gap: 12px;
+
+    width: 50vw;
+    height: 50vh;
+  }
+
+  .M > .C > .box > .Mg {
+    min-height: 80px;
+  }
+
+  .M > .C > .contact > .txt > .img {
+    width: 22vw;
+    height: 18vh;
+
+    background-repeat: no-repeat;
+  }
+}
+
+@media screen and (min-height: 1180px) {
+  .M > .C > .contact > .txt > .img {
+    width: 26vw;
+    height: 18vh;
+
+    background-repeat: no-repeat;
+  }
+}
